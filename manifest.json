@@ -1,0 +1,19 @@
+{
+  "name": "CyberTopup LAO - ເຕີມເກມ & ແອັບພຣີມ້ຽມ",
+  "short_name": "CyberTopup",
+  "description": "ລະບົບເຕີມເກມອອນລາຍ ແອັບພຣີມ້ຽມ ສະຕ໋ອກເຄື່ອງ ພ້ອມລະບົບຕົວແທນຈຳໜ່າຍ ແລະ ແອັດມິນ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060913",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
